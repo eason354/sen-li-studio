@@ -264,6 +264,11 @@ const WEB=[
     "Buildless Limits · WAIC",
     "无界造物节 · 世界人工智能大会",
     "https://buildless-limits-waic.ruby-flute-4091.chatgpt.site/?v=19&utm"
+  ],
+  [
+    "GMI Cloud · WAIC Interactive Check-in Map",
+    "GMI Cloud · WAIC 通关打卡地图",
+    "https://easonl-crypto.github.io/lisende-test/gmi-cloud-map/"
   ]
 ];
 const WORKS=[
