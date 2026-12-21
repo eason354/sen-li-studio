@@ -46,7 +46,7 @@ function editorial(){
  <h3>${m('GMI Cloud at WAIC','世界人工智能大会')}</h3>
  <p>${m('As a social media intern on GMI Cloud’s China marketing team, I helped write a white paper on Chinese AI companies expanding into international markets. The team released it at the 2026 World Artificial Intelligence Conference.','在 GMI Cloud 中国市场部实习期间，我参与撰写了中国 AI 产业出海白皮书。团队在 2026 年世界人工智能大会上发布了这份报告。')}</p>
  <p>${m('I designed the booth map and panel poster, worked on the check-in page and welcomed visitors at the booth.','我设计了展位地图和圆桌论坛海报，参与制作活动签到页，并在展台接待观众、解答咨询。')}</p>
- <div class="inlineLinks">${workLink('w06','Booth map','展位地图')}${workLink('w21','Panel poster','圆桌论坛海报')}<a href="${WEB[2][2]}" target="_blank" rel="noopener noreferrer">${m('Check-in page','活动签到页')}</a>${workLink('waic','Project details','项目详情')}</div>
+ <div class="inlineLinks">${workLink('w06','Booth map','展位地图')}${workLink('w21','Panel poster','圆桌论坛海报')}<a href="${WEB[2][2]}" target="_blank" rel="noopener noreferrer">${m('Check-in page','活动签到页')}</a><a href="${WEB[4][2]}" target="_blank" rel="noopener noreferrer">${m('Interactive check-in map','互动打卡地图')}</a>${workLink('waic','Project details','项目详情')}</div>
  </div></section>
  <section id="posters" class="editorBlock">
  <div class="rowHead"><h3>${m('Campaign posters','品牌与活动海报')}</h3>${allIn('Posters','All posters','全部海报')}</div>
